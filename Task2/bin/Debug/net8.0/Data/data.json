@@ -1,0 +1,13 @@
+{
+  "Restaurants": [
+    {
+      "Id": 1,
+      "Name": "Sushi Bar",
+      "Address": "\u0432\u0443\u043B. \u041B\u0435\u0441\u0456 \u0423\u043A\u0440\u0430\u0457\u043D\u043A\u0438, 5",
+      "IsOpen": true,
+      "MinOrderAmount": 150
+    }
+  ],
+  "Dishes": [],
+  "DeliveryOrders": []
+}
