@@ -1,128 +1,67 @@
-﻿using System.Text.Json;
-using FoodDeliveryApi.Models;
+﻿using FoodDeliveryApi.DTOs;
+using FoodDeliveryApi.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace FoodDeliveryApi.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
+[Authorize]
 public class DishesController : ControllerBase
 {
-    private readonly string filePath = Path.Combine(
-        Directory.GetCurrentDirectory(),
-        "Data",
-        "data.json");
+    private readonly IDishService _service;
 
-    private JsonData LoadData()
+    public DishesController(IDishService service)
     {
-        if (!System.IO.File.Exists(filePath))
-            return new JsonData();
-
-        string json = System.IO.File.ReadAllText(filePath);
-
-        return JsonSerializer.Deserialize<JsonData>(
-            json,
-            new JsonSerializerOptions
-            {
-                PropertyNameCaseInsensitive = true
-            }) ?? new JsonData();
-    }
-
-    private void SaveData(JsonData data)
-    {
-        string? directory = Path.GetDirectoryName(filePath);
-
-        if (directory != null)
-            Directory.CreateDirectory(directory);
-
-        string json = JsonSerializer.Serialize(
-            data,
-            new JsonSerializerOptions { WriteIndented = true });
-
-        System.IO.File.WriteAllText(filePath, json);
+        _service = service;
     }
 
     [HttpGet]
-    public IActionResult GetAll()
-    {
-        return Ok(LoadData().Dishes);
-    }
+    public async Task<IActionResult> GetAll() =>
+        Ok(await _service.GetAllAsync());
 
     [HttpGet("{id}")]
-    public IActionResult GetById(int id)
+    public async Task<IActionResult> GetById(string id)
     {
-        var dish = LoadData().Dishes
-            .FirstOrDefault(x => x.Id == id);
-
-        if (dish == null)
-            return NotFound("Страву не знайдено.");
-
-        return Ok(dish);
+        var result = await _service.GetByIdAsync(id);
+        return result == null ? NotFound() : Ok(result);
     }
 
     [HttpPost]
-    public IActionResult Create(Dish dish)
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> Create(CreateDishDto dto)
     {
-        var data = LoadData();
-
-        bool restaurantExists = data.Restaurants
-            .Any(x => x.Id == dish.RestaurantId);
-
-        if (!restaurantExists)
-            return BadRequest("Ресторан не знайдено.");
-
-        dish.Id = data.Dishes.Count == 0
-            ? 1
-            : data.Dishes.Max(x => x.Id) + 1;
-
-        data.Dishes.Add(dish);
-        SaveData(data);
-
-        return CreatedAtAction(
-            nameof(GetById),
-            new { id = dish.Id },
-            dish);
+        try
+        {
+            return Ok(await _service.CreateAsync(dto));
+        }
+        catch (InvalidOperationException ex)
+        {
+            return BadRequest(new { message = ex.Message });
+        }
     }
 
     [HttpPut("{id}")]
-    public IActionResult Update(int id, Dish updatedDish)
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> Update(string id, UpdateDishDto dto)
     {
-        var data = LoadData();
-
-        var dish = data.Dishes.FirstOrDefault(x => x.Id == id);
-
-        if (dish == null)
-            return NotFound("Страву не знайдено.");
-
-        bool restaurantExists = data.Restaurants
-            .Any(x => x.Id == updatedDish.RestaurantId);
-
-        if (!restaurantExists)
-            return BadRequest("Ресторан не знайдено.");
-
-        dish.RestaurantId = updatedDish.RestaurantId;
-        dish.Name = updatedDish.Name;
-        dish.Price = updatedDish.Price;
-        dish.IsAvailable = updatedDish.IsAvailable;
-
-        SaveData(data);
-
-        return Ok(dish);
+        try
+        {
+            var result = await _service.UpdateAsync(id, dto);
+            return result == null ? NotFound() : Ok(result);
+        }
+        catch (InvalidOperationException ex)
+        {
+            return BadRequest(new { message = ex.Message });
+        }
     }
 
     [HttpDelete("{id}")]
-    public IActionResult Delete(int id)
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> Delete(string id)
     {
-        var data = LoadData();
-
-        var dish = data.Dishes.FirstOrDefault(x => x.Id == id);
-
-        if (dish == null)
-            return NotFound("Страву не знайдено.");
-
-        data.Dishes.Remove(dish);
-        SaveData(data);
-
-        return NoContent();
+        var result = await _service.DeleteAsync(id);
+        return result ? NoContent() : NotFound();
     }
 }

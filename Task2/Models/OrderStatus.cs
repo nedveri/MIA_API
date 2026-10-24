@@ -5,5 +5,6 @@ public enum OrderStatus
     Pending,
     Cooking,
     InTransit,
-    Delivered
+    Delivered,
+    Cancelled
 }

@@ -1,118 +1,54 @@
-﻿using System.Text.Json;
-using FoodDeliveryApi.Models;
+﻿using FoodDeliveryApi.DTOs;
+using FoodDeliveryApi.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace FoodDeliveryApi.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
+[Authorize]
 public class RestaurantsController : ControllerBase
 {
-    private readonly string filePath = Path.Combine(
-        Directory.GetCurrentDirectory(),
-        "Data",
-        "data.json");
+    private readonly IRestaurantService _service;
 
-    private JsonData LoadData()
+    public RestaurantsController(IRestaurantService service)
     {
-        if (!System.IO.File.Exists(filePath))
-            return new JsonData();
-
-        string json = System.IO.File.ReadAllText(filePath);
-
-        return JsonSerializer.Deserialize<JsonData>(
-            json,
-            new JsonSerializerOptions
-            {
-                PropertyNameCaseInsensitive = true
-            }) ?? new JsonData();
-    }
-
-    private void SaveData(JsonData data)
-    {
-        string? directory = Path.GetDirectoryName(filePath);
-
-        if (directory != null)
-            Directory.CreateDirectory(directory);
-
-        string json = JsonSerializer.Serialize(
-            data,
-            new JsonSerializerOptions { WriteIndented = true });
-
-        System.IO.File.WriteAllText(filePath, json);
+        _service = service;
     }
 
     [HttpGet]
-    public IActionResult GetAll()
-    {
-        return Ok(LoadData().Restaurants);
-    }
+    public async Task<IActionResult> GetAll() =>
+        Ok(await _service.GetAllAsync());
 
     [HttpGet("{id}")]
-    public IActionResult GetById(int id)
+    public async Task<IActionResult> GetById(string id)
     {
-        var restaurant = LoadData().Restaurants
-            .FirstOrDefault(x => x.Id == id);
-
-        if (restaurant == null)
-            return NotFound("Ресторан не знайдено.");
-
-        return Ok(restaurant);
+        var result = await _service.GetByIdAsync(id);
+        return result == null ? NotFound() : Ok(result);
     }
 
     [HttpPost]
-    public IActionResult Create(Restaurant restaurant)
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> Create(CreateRestaurantDto dto)
     {
-        var data = LoadData();
-
-        restaurant.Id = data.Restaurants.Count == 0
-            ? 1
-            : data.Restaurants.Max(x => x.Id) + 1;
-
-        data.Restaurants.Add(restaurant);
-        SaveData(data);
-
-        return CreatedAtAction(
-            nameof(GetById),
-            new { id = restaurant.Id },
-            restaurant);
+        var result = await _service.CreateAsync(dto);
+        return Ok(result);
     }
 
     [HttpPut("{id}")]
-    public IActionResult Update(int id, Restaurant updatedRestaurant)
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> Update(string id, UpdateRestaurantDto dto)
     {
-        var data = LoadData();
-
-        var restaurant = data.Restaurants
-            .FirstOrDefault(x => x.Id == id);
-
-        if (restaurant == null)
-            return NotFound("Ресторан не знайдено.");
-
-        restaurant.Name = updatedRestaurant.Name;
-        restaurant.Address = updatedRestaurant.Address;
-        restaurant.IsOpen = updatedRestaurant.IsOpen;
-        restaurant.MinOrderAmount = updatedRestaurant.MinOrderAmount;
-
-        SaveData(data);
-
-        return Ok(restaurant);
+        var result = await _service.UpdateAsync(id, dto);
+        return result == null ? NotFound() : Ok(result);
     }
 
     [HttpDelete("{id}")]
-    public IActionResult Delete(int id)
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> Delete(string id)
     {
-        var data = LoadData();
-
-        var restaurant = data.Restaurants
-            .FirstOrDefault(x => x.Id == id);
-
-        if (restaurant == null)
-            return NotFound("Ресторан не знайдено.");
-
-        data.Restaurants.Remove(restaurant);
-        SaveData(data);
-
-        return NoContent();
+        var result = await _service.DeleteAsync(id);
+        return result ? NoContent() : NotFound();
     }
 }
