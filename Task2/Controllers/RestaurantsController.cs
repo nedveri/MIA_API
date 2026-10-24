@@ -1,6 +1,5 @@
 ﻿using System.Text.Json;
 using FoodDeliveryApi.Models;
-using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
 
 namespace FoodDeliveryApi.Controllers;
@@ -19,18 +18,26 @@ public class RestaurantsController : ControllerBase
         if (!System.IO.File.Exists(filePath))
             return new JsonData();
 
-        var json = System.IO.File.ReadAllText(filePath);
+        string json = System.IO.File.ReadAllText(filePath);
 
-        return JsonSerializer.Deserialize<JsonData>(json)
-               ?? new JsonData();
+        return JsonSerializer.Deserialize<JsonData>(
+            json,
+            new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            }) ?? new JsonData();
     }
 
     private void SaveData(JsonData data)
     {
-        var json = JsonSerializer.Serialize(data, new JsonSerializerOptions
-        {
-            WriteIndented = true
-        });
+        string? directory = Path.GetDirectoryName(filePath);
+
+        if (directory != null)
+            Directory.CreateDirectory(directory);
+
+        string json = JsonSerializer.Serialize(
+            data,
+            new JsonSerializerOptions { WriteIndented = true });
 
         System.IO.File.WriteAllText(filePath, json);
     }
@@ -38,16 +45,14 @@ public class RestaurantsController : ControllerBase
     [HttpGet]
     public IActionResult GetAll()
     {
-        var data = LoadData();
-        return Ok(data.Restaurants);
+        return Ok(LoadData().Restaurants);
     }
 
     [HttpGet("{id}")]
     public IActionResult GetById(int id)
     {
-        var data = LoadData();
-
-        var restaurant = data.Restaurants.FirstOrDefault(x => x.Id == id);
+        var restaurant = LoadData().Restaurants
+            .FirstOrDefault(x => x.Id == id);
 
         if (restaurant == null)
             return NotFound("Ресторан не знайдено.");
@@ -56,15 +61,8 @@ public class RestaurantsController : ControllerBase
     }
 
     [HttpPost]
-    public IActionResult Create(
-        Restaurant restaurant,
-        [FromServices] IValidator<Restaurant> validator)
+    public IActionResult Create(Restaurant restaurant)
     {
-        var validation = validator.Validate(restaurant);
-
-        if (!validation.IsValid)
-            return BadRequest(validation.Errors);
-
         var data = LoadData();
 
         restaurant.Id = data.Restaurants.Count == 0
@@ -72,7 +70,6 @@ public class RestaurantsController : ControllerBase
             : data.Restaurants.Max(x => x.Id) + 1;
 
         data.Restaurants.Add(restaurant);
-
         SaveData(data);
 
         return CreatedAtAction(
@@ -82,27 +79,20 @@ public class RestaurantsController : ControllerBase
     }
 
     [HttpPut("{id}")]
-    public IActionResult Update(
-        int id,
-        Restaurant restaurant,
-        [FromServices] IValidator<Restaurant> validator)
+    public IActionResult Update(int id, Restaurant updatedRestaurant)
     {
-        var validation = validator.Validate(restaurant);
-
-        if (!validation.IsValid)
-            return BadRequest(validation.Errors);
-
         var data = LoadData();
 
-        var existing = data.Restaurants.FirstOrDefault(x => x.Id == id);
+        var restaurant = data.Restaurants
+            .FirstOrDefault(x => x.Id == id);
 
-        if (existing == null)
+        if (restaurant == null)
             return NotFound("Ресторан не знайдено.");
 
-        restaurant.Id = id;
-
-        data.Restaurants.Remove(existing);
-        data.Restaurants.Add(restaurant);
+        restaurant.Name = updatedRestaurant.Name;
+        restaurant.Address = updatedRestaurant.Address;
+        restaurant.IsOpen = updatedRestaurant.IsOpen;
+        restaurant.MinOrderAmount = updatedRestaurant.MinOrderAmount;
 
         SaveData(data);
 
@@ -114,22 +104,15 @@ public class RestaurantsController : ControllerBase
     {
         var data = LoadData();
 
-        var restaurant = data.Restaurants.FirstOrDefault(x => x.Id == id);
+        var restaurant = data.Restaurants
+            .FirstOrDefault(x => x.Id == id);
 
         if (restaurant == null)
             return NotFound("Ресторан не знайдено.");
 
         data.Restaurants.Remove(restaurant);
-
         SaveData(data);
 
         return NoContent();
     }
-}
-
-public class JsonData
-{
-    public List<Restaurant> Restaurants { get; set; } = new();
-    public List<Dish> Dishes { get; set; } = new();
-    public List<DeliveryOrder> DeliveryOrders { get; set; } = new();
 }

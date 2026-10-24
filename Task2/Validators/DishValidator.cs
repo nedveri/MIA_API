@@ -18,6 +18,7 @@ public class DishValidator : AbstractValidator<Dish>
             .WithMessage("Назва страви містить недопустимі символи.");
 
         RuleFor(x => x.Price)
-            .GreaterThan(0);
+            .GreaterThan(0)
+            .LessThanOrEqualTo(100000);
     }
 }

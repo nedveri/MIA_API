@@ -36,3 +36,4 @@ C:\Users\Vitalii\source\repos\Task2\Task2\obj\Debug\net8.0\refint\FoodDeliveryAp
 C:\Users\Vitalii\source\repos\Task2\Task2\obj\Debug\net8.0\FoodDeliveryApi.pdb
 C:\Users\Vitalii\source\repos\Task2\Task2\obj\Debug\net8.0\FoodDeliveryApi.genruntimeconfig.cache
 C:\Users\Vitalii\source\repos\Task2\Task2\obj\Debug\net8.0\ref\FoodDeliveryApi.dll
+C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\FluentValidation.AspNetCore.dll

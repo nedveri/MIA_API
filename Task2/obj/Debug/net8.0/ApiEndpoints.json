@@ -80,7 +80,7 @@
   },
   {
     "ContainingType": "FoodDeliveryApi.Controllers.DeliveryOrdersController",
-    "Method": "ChangeStatus",
+    "Method": "UpdateStatus",
     "RelativePath": "api/DeliveryOrders/{id}/status",
     "HttpMethod": "PATCH",
     "IsController": true,
@@ -160,7 +160,7 @@
         "IsRequired": true
       },
       {
-        "Name": "dish",
+        "Name": "updatedDish",
         "Type": "FoodDeliveryApi.Models.Dish",
         "IsRequired": true
       }
@@ -239,7 +239,7 @@
         "IsRequired": true
       },
       {
-        "Name": "restaurant",
+        "Name": "updatedRestaurant",
         "Type": "FoodDeliveryApi.Models.Restaurant",
         "IsRequired": true
       }

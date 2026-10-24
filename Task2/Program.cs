@@ -1,14 +1,16 @@
 using FluentValidation;
+using FluentValidation.AspNetCore;
 using FoodDeliveryApi.Validators;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 
+builder.Services.AddFluentValidationAutoValidation();
+builder.Services.AddValidatorsFromAssemblyContaining<RestaurantValidator>();
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
-
-builder.Services.AddValidatorsFromAssemblyContaining<RestaurantValidator>();
 
 var app = builder.Build();
 

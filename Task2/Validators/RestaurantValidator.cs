@@ -20,6 +20,7 @@ public class RestaurantValidator : AbstractValidator<Restaurant>
             .MaximumLength(200);
 
         RuleFor(x => x.MinOrderAmount)
-            .GreaterThanOrEqualTo(0);
+            .GreaterThanOrEqualTo(0)
+            .LessThanOrEqualTo(100000);
     }
 }

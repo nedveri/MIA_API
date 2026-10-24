@@ -12,8 +12,8 @@ public class DeliveryOrderValidator : AbstractValidator<DeliveryOrder>
 
         RuleFor(x => x.DishIds)
             .NotEmpty()
-            .Must(x => x.Count > 0)
-            .WithMessage("Замовлення повинно містити хоча б одну страву.");
+            .Must(ids => ids.All(id => id > 0))
+            .WithMessage("Список страв має містити додатні ідентифікатори.");
 
         RuleFor(x => x.DeliveryAddress)
             .NotEmpty()
