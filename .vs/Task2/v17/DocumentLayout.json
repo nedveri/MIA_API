@@ -3,60 +3,140 @@
   "WorkspaceRootPath": "C:\\Users\\Vitalii\\source\\repos\\Task2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\deliveryorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\deliveryorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\validators\\restaurantvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\validators\\restaurantvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\dishescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\dishescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\authcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\authcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\data\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\data\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\validators\\dishvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\validators\\dishvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\validators\\deliveryordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\validators\\deliveryordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\deliveryorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\deliveryorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\fooddeliveryapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\fooddeliveryapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\tokenservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\tokenservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\validators\\restaurantdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\validators\\restaurantdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\validators\\dishdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\validators\\dishdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\deliveryorderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\deliveryorderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\dishservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\dishservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\restaurantservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\restaurantservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\validators\\deliveryorderdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\validators\\deliveryorderdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\testcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\testcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\deliveryorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\deliveryorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\dishescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\dishescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\ideliveryorderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\ideliveryorderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\idishservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\idishservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\services\\irestaurantservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\services\\irestaurantservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\repositories\\mongorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\repositories\\mongorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\dtos\\deliveryorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\dtos\\deliveryorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\dtos\\dishdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\dtos\\dishdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\dtos\\restaurantdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\dtos\\restaurantdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\deliveryorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\deliveryorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|c:\\users\\vitalii\\source\\repos\\task2\\task2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{650DFBFD-138E-4963-ABEC-50DD3845C811}|Task2\\FoodDeliveryApi.csproj|solutionrelative:task2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,60 +146,314 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 27,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TestControllers.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\TestControllers.cs",
+              "RelativeDocumentMoniker": "Task2\\Controllers\\TestControllers.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\TestControllers.cs",
+              "RelativeToolTip": "Task2\\Controllers\\TestControllers.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:36:00.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthControllers.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\AuthControllers.cs",
+              "RelativeDocumentMoniker": "Task2\\Controllers\\AuthControllers.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\AuthControllers.cs",
+              "RelativeToolTip": "Task2\\Controllers\\AuthControllers.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwFYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:35:33.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "AuthServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\AuthServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\AuthServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\AuthServices.cs",
+              "RelativeToolTip": "Task2\\Services\\AuthServices.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAIwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:35:15.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\appsettings.json",
+              "RelativeDocumentMoniker": "Task2\\appsettings.json",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\appsettings.json",
+              "RelativeToolTip": "Task2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-24T18:34:32.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IDeliveryOrderServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\IDeliveryOrderServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\IDeliveryOrderServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\IDeliveryOrderServices.cs",
+              "RelativeToolTip": "Task2\\Services\\IDeliveryOrderServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:32:21.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDishServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\IDishServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\IDishServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\IDishServices.cs",
+              "RelativeToolTip": "Task2\\Services\\IDishServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:31:51.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IRestaurantServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\IRestaurantServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\IRestaurantServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\IRestaurantServices.cs",
+              "RelativeToolTip": "Task2\\Services\\IRestaurantServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:31:30.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Task2\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Task2\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:29:15.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Task2\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "Task2\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:26:18.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\TokenServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\TokenServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\TokenServices.cs",
+              "RelativeToolTip": "Task2\\Services\\TokenServices.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAqwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:25:50.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeliveryOrderServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\DeliveryOrderServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\DeliveryOrderServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\DeliveryOrderServices.cs",
+              "RelativeToolTip": "Task2\\Services\\DeliveryOrderServices.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAiwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:25:34.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DishServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\DishServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\DishServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\DishServices.cs",
+              "RelativeToolTip": "Task2\\Services\\DishServices.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwCAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:25:20.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestaurantServices.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\RestaurantServices.cs",
+              "RelativeDocumentMoniker": "Task2\\Services\\RestaurantServices.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Services\\RestaurantServices.cs",
+              "RelativeToolTip": "Task2\\Services\\RestaurantServices.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA0wCEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:25:13.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Task2\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Task2\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:24:27.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MongoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\MongoRepository.cs",
+              "RelativeDocumentMoniker": "Task2\\Repositories\\MongoRepository.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\MongoRepository.cs",
+              "RelativeToolTip": "Task2\\Repositories\\MongoRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:24:09.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Task2\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Task2\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:23:50.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "Task2\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "Task2\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:23:22.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeliveryOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\DeliveryOrder.cs",
+              "RelativeDocumentMoniker": "Task2\\DTOs\\DeliveryOrder.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\DeliveryOrder.cs",
+              "RelativeToolTip": "Task2\\DTOs\\DeliveryOrder.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA4wB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:22:55.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DishDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\DishDtos.cs",
+              "RelativeDocumentMoniker": "Task2\\DTOs\\DishDtos.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\DishDtos.cs",
+              "RelativeToolTip": "Task2\\DTOs\\DishDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:22:25.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RestaurantDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\RestaurantDtos.cs",
+              "RelativeDocumentMoniker": "Task2\\DTOs\\RestaurantDtos.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\DTOs\\RestaurantDtos.cs",
+              "RelativeToolTip": "Task2\\DTOs\\RestaurantDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:22:18.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Task2\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\AppUser.cs",
+              "RelativeToolTip": "Task2\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T18:20:51.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "DishesController.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\DishesController.cs",
               "RelativeDocumentMoniker": "Task2\\Controllers\\DishesController.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\DishesController.cs",
               "RelativeToolTip": "Task2\\Controllers\\DishesController.cs",
-              "ViewState": "AgIAAHMAAAAAAAAAAAAuwIsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwEIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:14:25.407Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 16,
               "Title": "DeliveryOrdersController.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\DeliveryOrdersController.cs",
               "RelativeDocumentMoniker": "Task2\\Controllers\\DeliveryOrdersController.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\DeliveryOrdersController.cs",
               "RelativeToolTip": "Task2\\Controllers\\DeliveryOrdersController.cs",
-              "ViewState": "AgIAAIsAAAAAAAAAAAAQwKsAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T07:14:38.382Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T07:14:38.382Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DeliveryOrderValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DeliveryOrderValidator.cs",
-              "RelativeDocumentMoniker": "Task2\\Validators\\DeliveryOrderValidator.cs",
-              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DeliveryOrderValidator.cs",
-              "RelativeToolTip": "Task2\\Validators\\DeliveryOrderValidator.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "DeliveryOrderDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DeliveryOrderDtoValidator.cs",
+              "RelativeDocumentMoniker": "Task2\\Validators\\DeliveryOrderDtoValidator.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DeliveryOrderDtoValidator.cs",
+              "RelativeToolTip": "Task2\\Validators\\DeliveryOrderDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:15:17.389Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "DishValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DishValidator.cs",
-              "RelativeDocumentMoniker": "Task2\\Validators\\DishValidator.cs",
-              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DishValidator.cs",
-              "RelativeToolTip": "Task2\\Validators\\DishValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "DishDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DishDtoValidator.cs",
+              "RelativeDocumentMoniker": "Task2\\Validators\\DishDtoValidator.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\DishDtoValidator.cs",
+              "RelativeToolTip": "Task2\\Validators\\DishDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:15:05.579Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 33,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Task2\\Properties\\launchSettings.json",
@@ -131,111 +465,101 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 18,
               "Title": "RestaurantsController.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\RestaurantsController.cs",
               "RelativeDocumentMoniker": "Task2\\Controllers\\RestaurantsController.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Controllers\\RestaurantsController.cs",
               "RelativeToolTip": "Task2\\Controllers\\RestaurantsController.cs",
-              "ViewState": "AgIAAFsAAAAAAAAAAAAjwBcAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwCgAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:14:11.32Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Program.cs",
               "RelativeDocumentMoniker": "Task2\\Program.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Program.cs",
               "RelativeToolTip": "Task2\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADkAAAAAAAAAAAAcwEgAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T07:22:08.858Z"
+              "WhenOpened": "2026-10-01T07:22:08.858Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RestaurantValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\RestaurantValidator.cs",
-              "RelativeDocumentMoniker": "Task2\\Validators\\RestaurantValidator.cs",
-              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\RestaurantValidator.cs",
-              "RelativeToolTip": "Task2\\Validators\\RestaurantValidator.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA0AAAAOAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "RestaurantDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\RestaurantDtoValidator.cs",
+              "RelativeDocumentMoniker": "Task2\\Validators\\RestaurantDtoValidator.cs",
+              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Validators\\RestaurantDtoValidator.cs",
+              "RelativeToolTip": "Task2\\Validators\\RestaurantDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:14:55.316Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 30,
               "Title": "OrderStatus.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\OrderStatus.cs",
               "RelativeDocumentMoniker": "Task2\\Models\\OrderStatus.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\OrderStatus.cs",
               "RelativeToolTip": "Task2\\Models\\OrderStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:18:16.181Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "data.json",
-              "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Data\\data.json",
-              "RelativeDocumentMoniker": "Task2\\Data\\data.json",
-              "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Data\\data.json",
-              "RelativeToolTip": "Task2\\Data\\data.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-10-01T07:16:06.304Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 31,
               "Title": "Dish.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\Dish.cs",
               "RelativeDocumentMoniker": "Task2\\Models\\Dish.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\Dish.cs",
               "RelativeToolTip": "Task2\\Models\\Dish.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBMAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:09:50.458Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 32,
               "Title": "Restaurant.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\Restaurant.cs",
               "RelativeDocumentMoniker": "Task2\\Models\\Restaurant.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\Restaurant.cs",
               "RelativeToolTip": "Task2\\Models\\Restaurant.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:07:51.281Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 29,
               "Title": "DeliveryOrder.cs",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\DeliveryOrder.cs",
               "RelativeDocumentMoniker": "Task2\\Models\\DeliveryOrder.cs",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\Models\\DeliveryOrder.cs",
               "RelativeToolTip": "Task2\\Models\\DeliveryOrder.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAA7wB0AAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA+wB8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-01T07:10:01.192Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 4,
               "Title": "FoodDeliveryApi.csproj",
               "DocumentMoniker": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\FoodDeliveryApi.csproj",
               "RelativeDocumentMoniker": "Task2\\FoodDeliveryApi.csproj",
               "ToolTip": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\FoodDeliveryApi.csproj",
               "RelativeToolTip": "Task2\\FoodDeliveryApi.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-10-01T07:06:06.143Z"
+              "WhenOpened": "2026-10-01T07:06:06.143Z",
+              "EditorCaption": ""
             }
           ]
         }

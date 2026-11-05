@@ -37,7 +37,6 @@ C:\Users\Vitalii\source\repos\Task2\Task2\obj\Debug\net8.0\FoodDeliveryApi.genru
 C:\Users\Vitalii\source\repos\Task2\Task2\obj\Debug\net8.0\ref\FoodDeliveryApi.dll
 C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
 C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\AutoMapper.dll
-C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\DnsClient.dll
 C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\Vitalii\source\repos\Task2\Task2\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll

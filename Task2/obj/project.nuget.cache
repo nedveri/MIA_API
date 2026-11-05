@@ -1,11 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "rXRqyv2byXw=",
+  "dgSpecHash": "uOTyHCQKQHs=",
   "success": true,
   "projectFilePath": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\FoodDeliveryApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Vitalii\\.nuget\\packages\\automapper\\15.1.1\\automapper.15.1.1.nupkg.sha512",
-    "C:\\Users\\Vitalii\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
     "C:\\Users\\Vitalii\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
     "C:\\Users\\Vitalii\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\Vitalii\\.nuget\\packages\\fluentvalidation.aspnetcore\\11.3.1\\fluentvalidation.aspnetcore.11.3.1.nupkg.sha512",
@@ -44,18 +43,5 @@
     "C:\\Users\\Vitalii\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512",
     "C:\\Users\\Vitalii\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1608",
-      "level": "Warning",
-      "message": "Detected package version outside of dependency constraint: AutoMapper.Extensions.Microsoft.DependencyInjection 12.0.1 requires AutoMapper (= 12.0.1) but version AutoMapper 15.1.1 was resolved.",
-      "projectPath": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\FoodDeliveryApi.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\Vitalii\\source\\repos\\Task2\\Task2\\FoodDeliveryApi.csproj",
-      "libraryId": "AutoMapper",
-      "targetGraphs": [
-        "net8.0"
-      ]
-    }
-  ]
+  "logs": []
 }
