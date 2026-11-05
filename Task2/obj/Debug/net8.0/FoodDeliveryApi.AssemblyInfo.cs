@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FoodDeliveryApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86f2c648bb607c04ae071e12fce9f6bac3b73e93")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e92a124812dc94311a9b0ac45a4344a950fb1af")]
 [assembly: System.Reflection.AssemblyProductAttribute("FoodDeliveryApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FoodDeliveryApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

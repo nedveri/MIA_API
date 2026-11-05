@@ -1,4 +1,4 @@
-﻿using AutoMapper;
+using AutoMapper;
 using FoodDeliveryApi.DTOs;
 using FoodDeliveryApi.Models;
 using FoodDeliveryApi.Repositories;
@@ -27,6 +27,24 @@ public class DeliveryOrderService : IDeliveryOrderService
     public async Task<List<DeliveryOrderResponseDto>> GetAllAsync() =>
         _mapper.Map<List<DeliveryOrderResponseDto>>(
             await _orders.GetAllAsync());
+
+    public async Task<decimal> GetAverageOrderAmountAsync()
+    {
+        var orders = await _orders.GetAllAsync();
+        return orders.Count == 0 ? 0 : orders.Average(x => x.TotalAmount);
+    }
+
+    public async Task<decimal> GetOrdersTotalForPeriodAsync(DateTime from, DateTime to)
+    {
+        if (from > to)
+            throw new ArgumentException("Початкова дата не може бути пізнішою за кінцеву.");
+
+        var orders = await _orders.GetAllAsync();
+
+        return orders
+            .Where(x => x.CreatedAt >= from && x.CreatedAt <= to)
+            .Sum(x => x.TotalAmount);
+    }
 
     public async Task<DeliveryOrderResponseDto?> GetByIdAsync(string id)
     {
